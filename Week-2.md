@@ -28,25 +28,32 @@ Nee die verwacht ik niet.
 
 
 # Donderdag
-# Naam
+# Anisha Basropansingh
 **Wat heb je sinds de vorige stand-up gedaan? **
+Ik heb een beginnetje gemaakt aan mijn behoefteanalyse.
 
 **Wat ga je vandaag doen? **
+Mijn behoefteanalyse afronden, en als mijn groepje dat ook heeft gedaan, dan de groepsversie maken.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Nee die verwacht ik niet.
 
-
-# Naam
+# Heba Al Zoobe
 **Wat heb je sinds de vorige stand-up gedaan? **
+Ik ben begonnen aan mijn behoefteanalyse.
 
 **Wat ga je vandaag doen? **
+Vandaag ga ik verder aan mijn behoefteanalyse.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Nee, die verwacht ik niet.
 
-
-# Naam
+# Max van Berge Henegouwen
 **Wat heb je sinds de vorige stand-up gedaan? **
+Sinds vorige stand-up, heb ik een begin gemaakt aan mijn behoefteanalyse.
 
 **Wat ga je vandaag doen? **
+Vandaag ga ik mijn behoefteanalyse afronden.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Nee die verwacht ik niet.
