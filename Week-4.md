@@ -32,19 +32,25 @@ Nee, die verwacht ik niet
 
 # Donderdag
 
-# Naam
+# Anisha Basropansingh
 **Wat heb je sinds de vorige stand-up gedaan? **
+Mijn functioneel functioneel ontwerp gemaakt.
 
 **Wat ga je vandaag doen? **
+De groepsversie maken en een begin aan onze technische ontwerp
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Nee, misschien tijdnoot
 
-# Naam
+# Heba Al Zoobi
 **Wat heb je sinds de vorige stand-up gedaan? **
+Mijn functioneel functioneel ontwerp gemaakt.
 
 **Wat ga je vandaag doen? **
+Vandaag maak ik de groepsversie van FO met mijn team, en daarna maak ik een begin aan mijn technische ontwerp
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Nee
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
