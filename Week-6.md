@@ -32,19 +32,25 @@ Nee, die verwacht ik niet
 
 # Donderdag
 
-# Naam
+# Anisha Basropansingh
 **Wat heb je sinds de vorige stand-up gedaan? **
+Ik heb de groepsversie gemaakt van TO met mijn teamleden, en ik heb mijn ontwikkelomgeving afgemaakt.
 
 **Wat ga je vandaag doen? **
+De groepsversie maken onze ontwikkelomgeving
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Nee, die verwacht ik niet.
 
-# Naam
+# Heba Al Zoobe
 **Wat heb je sinds de vorige stand-up gedaan? **
+Ik heb induviduele versie gemaakt van mijn TO, en daarna meegeholpen aan de groepsversie.
 
 **Wat ga je vandaag doen? **
+Mijn ontwikkelomgeving maken, en daarna ook de groepsversie van onze ontwikkelomgeving
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Nee
 
 # Naam
 **Wat heb je sinds de vorige stand-up gedaan? **
