@@ -28,12 +28,15 @@ Nee, maar als ik ze krijg kan mijn teamlid mij helpen.
 
 
 # Donderdag
-## Naam
+## Anisha Basropansingh
 **Wat heb je sinds de vorige stand-up gedaan?**
+Gewerkt aan de spash screen
 
 **Wat ga je vandaag doen?**
+Splash screen afmaken
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Misschien tijdsnoot
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
