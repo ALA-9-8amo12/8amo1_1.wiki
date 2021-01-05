@@ -28,19 +28,25 @@ Nee.
 
 
 # Dinsdag
-## Naam
+## Anisha Basropansingh
 **Wat heb je sinds de vorige stand-up gedaan?**
+De code doorgenomen en kijken hoe wij de oefen pagina gaan aanpakken
 
 **Wat ga je vandaag doen?**
+verder werken aan de oefen pagina
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Misschien tijd te kort, of te weinig kennis
 
-## Naam
+## Heba Al Zoobe
 **Wat heb je sinds de vorige stand-up gedaan?**
+De code doorgenomen en kijken hoe wij de oefen pagina gaan aanpakken
 
 **Wat ga je vandaag doen?**
+verder met de oefen pagina
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+misschien tijd te kort
 
 ## Naam
 **Wat heb je sinds de vorige stand-up gedaan?**
